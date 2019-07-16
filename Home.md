@@ -18,7 +18,7 @@ Welcome to the MGV6 wiki!
 * [PocketBSD](http://www008.upp.so-net.ne.jp/pocketbsd/)
     * 文字化けする。注意。
     * ドライバの実装の参考になるだろう
-    * [PAO ftp](ftp://daemon.jp.freebsd.org/pub/FreeBSD-jp/PAO/)
+    * [PAO](http://www.jp.freebsd.org/PAO/index-j.html), [ftp](ftp://daemon.jp.freebsd.org/pub/FreeBSD-jp/PAO/)
     * [技術資料](https://web.archive.org/web/20010620115846/http://www02.u-page.so-net.ne.jp/ca2/takemura/techinfo/)
 * DOS
     * [IDE MBR CHS](http://park12.wakwak.com/~eslab/pcmemo/hdisk/hdisk4.html)
