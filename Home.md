@@ -12,6 +12,9 @@ Welcome to the MGV6 wiki!
         * キットが置いてあり、サイトは非常に分かりにくいが、メンテはされている模様
     * [モバイルギア MC-MK32活用例](http://yuki-lab.jp/palmtop/mg.html)
         * W-SHIFT DOS の config, autoexec が参考になる
+    * [MOBA DOS Q & A](http://tanu.yokochou.com/mg/mobados_QA.html)
+        * [市販単３充電池の加工法](http://b.z-z.jp/pcbbs.cgi?id=mobaDOS_BBS&p3=&th=162)
+        * [DOS＆BSD](http://b.z-z.jp/pcbbs.cgi?id=mobaDOS_BBS&p3=&th=22)
 * [PocketBSD](http://www008.upp.so-net.ne.jp/pocketbsd/)
     * 文字化けする。注意。
     * ドライバの実装の参考になるだろう
