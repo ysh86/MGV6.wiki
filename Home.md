@@ -1,19 +1,35 @@
 Welcome to the MGV6 wiki!
 
 # Links
-* [MG LIB](http://mb.amcsys.com/mlib/)
-    * 網羅的に置いてある
-* [時計じかけ別館 MobileGear](https://web.archive.org/web/19990428153951/http://www.asahi-net.or.jp:80/~bx6y-asi/aki/mg/useDOS.htm)
-    * ドライバ類の大元
-* [パソコンの部屋(okada)](http://home.e-catv.ne.jp/okadaf/personal.html)
-    * ドライバ類のパッチ
-* [kyou](https://www.mobile-gear.net/doskitfre.htm)
-    * キットが置いてあり、サイトは非常に分かりにくいが、メンテはされている模様
-* [モバイルギア MC-MK32活用例](http://yuki-lab.jp/palmtop/mg.html)
-    * W-SHIFT DOS の config, autoexec が参考になる
+* DOS 化
+    * [MG LIB](http://mb.amcsys.com/mlib/)
+        * 網羅的に置いてある
+    * [時計じかけ別館 MobileGear](https://web.archive.org/web/19990428153951/http://www.asahi-net.or.jp:80/~bx6y-asi/aki/mg/useDOS.htm)
+        * ドライバ類の大元
+    * [パソコンの部屋(okada)](http://home.e-catv.ne.jp/okadaf/personal.html)
+        * ドライバ類のパッチ
+    * [kyou](https://www.mobile-gear.net/doskitfre.htm)
+        * キットが置いてあり、サイトは非常に分かりにくいが、メンテはされている模様
+    * [モバイルギア MC-MK32活用例](http://yuki-lab.jp/palmtop/mg.html)
+        * W-SHIFT DOS の config, autoexec が参考になる
 * [PocketBSD](http://www008.upp.so-net.ne.jp/pocketbsd/)
     * 文字化けする。注意。
     * ドライバの実装の参考になるだろう
+    * [技術資料](https://web.archive.org/web/20010620115846/http://www02.u-page.so-net.ne.jp/ca2/takemura/techinfo/)
 * DOS
     * [IDE MBR CHS](http://park12.wakwak.com/~eslab/pcmemo/hdisk/hdisk4.html)
     * [FAT16](https://www.wdic.org/w/TECH/FAT16)
+## 詳細未調査
+* [モバDOSの世界](http://suzuden.web.fc2.com/mymoba/mobados/mobados.htm)
+* [NEC Mobile Gear MC-K1](https://1bnote.at-ninja.jp/aomoba.html)
+    * 擬古文風の書き方が鼻につく
+* [【2018年度版】MS-DOS版Mobile Gear（モバイルギア）の分解方法完全解説](http://hitoriblog.com/?p=54273)
+    * すばらしい
+* [VZ/DOSモバTIPS](http://tamaneko.world.coocan.jp/Wiki/wifky.cgi?p=VZ%2FDOS%A5%E2%A5%D0TIPS)
+    * card boot が詳しい
+* [モバイルギアでカードブート](https://remu-link.hatenablog.com/entry/20070820)
+* [DOS で使う](http://sharl.haun.org/mg/dos.html)
+    * 環境構築全般
+* [Intel 486GX](https://web.archive.org/web/20070808145611/http://developer.intel.com/design/intarch/prodbref/272713.htm#A7)
+* [Pocket Linux Project](https://web.archive.org/web/20160630025500/http://emmie.koka-in.org/~kensyu/mobilegear/index.html)
+* []()
