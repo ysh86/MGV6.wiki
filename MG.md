@@ -51,9 +51,10 @@ CF 経由だと抜き差しでコネクタに負担がかかるのと、そも�
 
 ### main memory
 * 1MB はある。当たり前だけど。
-    * 64(EMS page0-3) + 36 + 64 = 164KB は空いている。
-    * 640 + 164 = 804KB 程度
+    * 64(EMS page0-3)KB は空いている。
+    * 640 + 64 = 704KB 程度
 * XMS はどれだけあるのか？
+    * RAMDISK 816KB + XMS/EMS 208KB/13page
 * ユーザースペース 公称
     * K1: 約650KB
     * 以降: 約2MB
@@ -74,21 +75,17 @@ CF 経由だと抜き差しでコネクタに負担がかかるのと、そも�
 
 #### EMM386
 https://www.glamenv-septzen.net/view/632
-* X=A000-AFFF: 64KB 禁止
+* X=A000-AFFF: 64KB = 16KB 禁止 + 36KB 謎 + 12KB ドライバ1
 * (B000-BFFF: 64KB graphics?)
 * P0=C000: 16KB EMS page0 実メモリとして使えるだろう
 * P1=C400: 16KB EMS page1 実メモリとして使えるだろう
 * P2=C800: 16KB EMS page2 実メモリとして使えるだろう
 * P3=CC00: 16KB EMS page3 実メモリとして使えるだろう
 * X=D000-D3FF: 16KB 禁止
-* RAM=D400-DCFF: 36KB おそらく I= と同じ意味
-* X=DD00-DFFF: 12KB 禁止
-* RAM=E000-EFFF: 64KB おそらく I= と同じ意味
+* RAM=D400-DBFF: 32KB ドライバ2
+* X=DC00-DFFF: 16KB 禁止
+* RAM=E000-EFFF: 64KB ドライバ3
 * (F000-FFFF: 64KB ROM BIOS)
-#### RAMDISK はどう実現しているのか？
-XRDISK -X:256
-XMS から 256KB 確保という意味。
-残りの XMS は、標準では全部 EMS に割り当てている。
 #### drive
 * A: CF
 * B: (N/A)
