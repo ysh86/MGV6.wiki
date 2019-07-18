@@ -26,6 +26,7 @@ Welcome to the MGV6 wiki!
 
 ## 基本
 * DOS
+    * [技術/歴史/DOS時代のメモリ管理(EMS,XMS周辺)](https://www.glamenv-septzen.net/view/632)
     * [IDE MBR CHS](http://park12.wakwak.com/~eslab/pcmemo/hdisk/hdisk4.html)
     * [FAT16](https://www.wdic.org/w/TECH/FAT16)
 * [Intel 486GX](https://web.archive.org/web/20070808145611/http://developer.intel.com/design/intarch/prodbref/272713.htm#A7)
