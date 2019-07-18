@@ -1,5 +1,3 @@
-Welcome to the MGV6 wiki!
-
 # Links
 ## DOS 化
 * [MG LIB](http://mb.amcsys.com/mlib/)
