@@ -1,4 +1,3 @@
-# Links
 ## DOS 化
 * [MG LIB](http://mb.amcsys.com/mlib/)
     * 網羅的に置いてある
